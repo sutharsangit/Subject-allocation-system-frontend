@@ -12,7 +12,7 @@ function SubjectEdit() {
 
   const fetchSubject = useCallback(async () => {
     try {
-      const response = await axios.get(`http://localhost:5000/api/subjects/${id}`);
+      const response = await axios.get(`https://subject-allocation-system-backend.onrender.com/api/subjects/${id}`);
       const subject = response.data;
       
       setValue('subjectCode', subject.subjectCode);

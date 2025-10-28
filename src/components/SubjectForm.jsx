@@ -11,7 +11,7 @@ function SubjectForm() {
   const onSubmit = async (data) => {
     setLoading(true);
     try {
-      await axios.post('http://localhost:5000/api/subjects', data);
+      await axios.post('https://subject-allocation-system-backend.onrender.com/api/subjects', data);
       alert('Subject added successfully!');
       navigate('/');
     } catch (error) {

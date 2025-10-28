@@ -10,7 +10,7 @@ function SubjectView() {
 
   const fetchSubject = useCallback(async () => {
     try {
-      const response = await axios.get(`http://localhost:5000/api/subjects/${id}`);
+      const response = await axios.get(`https://subject-allocation-system-backend.onrender.com/api/subjects/${id}`);
       setSubject(response.data);
     } catch (error) {
       alert('Error fetching subject: ' + error.message);
