@@ -35,7 +35,7 @@ function SubjectEdit() {
   const onSubmit = async (data) => {
     setLoading(true);
     try {
-      await axios.put(`http://localhost:5000/api/subjects/${id}`, data);
+      await axios.put(`https://subject-allocation-system-backend.onrender.com/api/subjects/${id}`, data);
       alert('Subject updated successfully!');
       navigate('/');
     } catch (error) {

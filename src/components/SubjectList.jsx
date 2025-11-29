@@ -13,7 +13,7 @@ function SubjectList() {
 
   const fetchSubjects = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/subjects');
+      const response = await axios.get('https://subject-allocation-system-backend.onrender.com/api/subjects');
       setSubjects(response.data);
     } catch (error) {
       alert('Error fetching subjects: ' + error.message);
@@ -25,7 +25,7 @@ function SubjectList() {
   const handleDelete = async (id) => {
     if (window.confirm('Are you sure you want to delete this subject?')) {
       try {
-        await axios.delete(`http://localhost:5000/api/subjects/${id}`);
+        await axios.delete(`https://subject-allocation-system-backend.onrender.com/api/subjects/${id}`);
         alert('Subject deleted successfully!');
         fetchSubjects();
       } catch (error) {
